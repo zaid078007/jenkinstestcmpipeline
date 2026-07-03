@@ -11,8 +11,7 @@ pipeline {
             steps {
                 echo "stage-1"
                 // Wrap the python command in an 'sh' block so Jenkins executes it in the terminal
-                // Use 'bat "python cloud.py"' if your Jenkins server runs on Windows
-                'bat' 'python cloud.py'
+                // Use 'bat "python cloud.py"' if your Jenkins server runs on Windows  'bat' 'python cloud.py'
             }
         }
         stage('Test') {
